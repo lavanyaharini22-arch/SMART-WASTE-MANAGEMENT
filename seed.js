@@ -5,20 +5,20 @@ import { User, Report, GarbageBin, CollectionRoute, Complaint, CollectionHistory
 await mongoose.connect(process.env.MONGO_URI);
 
 const people = [
-  ['City Admin', 'admin@waste.com', 'Admin@123', 'admin'],
-  ['Demo Citizen', 'user@waste.com', 'User@123', 'user'],
-  ['Ravi Kumar', 'manager.ravi@waste.com', 'Manager@123', 'manager'],
-  ['Anita Sharma', 'manager.anita@waste.com', 'Manager@123', 'manager'],
-  ['Karthik Worker', 'worker.karthik@waste.com', 'Worker@123', 'worker'],
-  ['Meena Worker', 'worker.meena@waste.com', 'Worker@123', 'worker'],
-  ['Joseph Worker', 'worker.joseph@waste.com', 'Worker@123', 'worker'],
-  ['Priya Worker', 'worker.priya@waste.com', 'Worker@123', 'worker'],
-  ['Rahul Worker', 'worker.rahul@waste.com', 'Worker@123', 'worker'],
-  ['Lakshmi Worker', 'worker.lakshmi@waste.com', 'Worker@123', 'worker'],
-  ['Arun Worker', 'worker.arun@waste.com', 'Worker@123', 'worker'],
-  ['Divya Worker', 'worker.divya@waste.com', 'Worker@123', 'worker'],
-  ['Salim Worker', 'worker.salim@waste.com', 'Worker@123', 'worker'],
-  ['Nisha Worker', 'worker.nisha@waste.com', 'Worker@123', 'worker']
+  ['City Admin', 'admin@waste.com', process.env.ADMIN_PASSWORD, 'admin'],
+  ['Demo Citizen', 'user@waste.com', process.env.DEMO_PASSWORD, 'user'],
+  ['Ravi Kumar', 'manager.ravi@waste.com', process.env.DEMO_PASSWORD, 'manager'],
+  ['Anita Sharma', 'manager.anita@waste.com', process.env.DEMO_PASSWORD, 'manager'],
+  ['Karthik Worker', 'worker.karthik@waste.com', process.env.DEMO_PASSWORD, 'worker'],
+  ['Meena Worker', 'worker.meena@waste.com', process.env.DEMO_PASSWORD, 'worker'],
+  ['Joseph Worker', 'worker.joseph@waste.com', process.env.DEMO_PASSWORD, 'worker'],
+  ['Priya Worker', 'worker.priya@waste.com', process.env.DEMO_PASSWORD, 'worker'],
+  ['Rahul Worker', 'worker.rahul@waste.com', process.env.DEMO_PASSWORD, 'worker'],
+  ['Lakshmi Worker', 'worker.lakshmi@waste.com', process.env.DEMO_PASSWORD, 'worker'],
+  ['Arun Worker', 'worker.arun@waste.com', process.env.DEMO_PASSWORD, 'worker'],
+  ['Divya Worker', 'worker.divya@waste.com', process.env.DEMO_PASSWORD, 'worker'],
+  ['Salim Worker', 'worker.salim@waste.com', process.env.DEMO_PASSWORD, 'worker'],
+  ['Nisha Worker', 'worker.nisha@waste.com', process.env.DEMO_PASSWORD, 'worker']
 ];
 const accounts = {};
 for (const [name, email, pass, role] of people) {
